@@ -1,0 +1,42 @@
+<!-- filename: public/index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fun Friday Group — Chat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <button id="backBtn" class="back">←</button>
+      <div class="group">
+        <img src="assets/group.png" class="group-img" />
+        <div>
+          <div class="group-title">Fun Friday Group</div>
+          <div class="group-sub">Anonymously Chat group_With_Anonymous ON</div>
+        </div>
+      </div>
+      <button id="anonToggle" class="anon-btn" title="Toggle anonymous">🕶️</button>
+    </header>
+
+    <main id="chat" class="chat">
+      <!-- messages injected here -->
+    </main>
+
+    <div class="status">Now you're appearing as <span id="appearAs">Kiran</span>!</div>
+
+    <footer class="composer">
+      <div class="inputwrap">
+        <input id="msgInput" placeholder="Type a message ..." />
+        <button id="attachBtn" class="icon">📎</button>
+      </div>
+      <button id="sendBtn" class="send">➤</button>
+    </footer>
+  </div>
+
+  <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>
